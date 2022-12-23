@@ -1,0 +1,28 @@
+# Welcome to the BLS-Transformer wiki!
+
+## Getting Started
+### Import Module
+`from bls_transformer import BLS'
+
+### Initialize Module
+`bls = BLS.API(series_id=[<YOUR SERIES ID(S)>],*)'
+
+### Converting Data
+To show the raw JSON dictionary, use `bls.json_response'. Otherwise, proceed with the command `bls.get_data_dictionary()` to initialize the data dictionary.
+
+## Accessing the Data
+### Get a DataFrame
+```
+df = bls.get_DataFrame(id=[<YOUR SERIES ID(S)>],index=[<INDEX>])
+```
+* Returns a DataFrame concatenated on the Series ID of each individual DataFrame.
+* A DataFrame's index is the same as the order in which the Series it corresponds to was initialized, starting at zero.
+###Get a Catalog
+```
+catalog = bls.get_catalog(id=[<YOUR SERIES ID(S)>],index=[<INDEX>])
+```
+* Returns a list of JSON dictionaries containing information about the requested Series.
+* A catalog's index is the same as the order in which the Series it corresponds to was initialized, starting at zero.
+
+
+
