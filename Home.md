@@ -17,6 +17,7 @@ df = bls.get_DataFrame(id=[<YOUR SERIES ID(S)>],index=[<INDEX>])
 ```
 * Returns a DataFrame concatenated on the Series ID of each individual DataFrame.
 * A DataFrame's index is the same as the order in which the Series it corresponds to was initialized, starting at zero.
+* The first DataFrame requested will always possess the 'Period' key concatenated on. This will lead to odd results if DataFrames with different periods (e.g., monthly/quarterly) are concatenated within the same `get_DataFrame()` request.
 ### Get Catalog
 ```
 catalog = bls.get_catalog(id=[<YOUR SERIES ID(S)>],index=[<INDEX>])
