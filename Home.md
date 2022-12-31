@@ -8,7 +8,7 @@
 `bls = BLS.API(series_id=[<YOUR SERIES ID(S)>],*)`
 
 ### Converting Data
-To show the raw JSON dictionary, use `bls.json_response`. Otherwise, proceed with the command `bls.get_data_dictionary()` to initialize the data dictionary.
+To show the raw JSON dictionary, use `bls.json_response`. Otherwise, proceed with the command `bls.transform_JSON()` to initialize the data dictionary.
 
 ## Accessing the Data
 ### Get DataFrame
