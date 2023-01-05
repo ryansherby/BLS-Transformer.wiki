@@ -13,7 +13,7 @@ To show the raw JSON dictionary, use `bls.json_response`. Otherwise, proceed wit
 ## Accessing the Data
 ### Get DataFrame
 ```
-df = bls.get_DataFrame(id=[<YOUR SERIES ID(S)>],index=[<INDEX>])
+df = bls.get_DataFrame(id=[<YOUR SERIES ID(S)>],index=[<INDEX>],axis=<DEFAULT=1>)
 ```
 * Returns a DataFrame concatenated on the Series ID of each individual DataFrame.
 * A DataFrame's index is the same as the order in which the Series it corresponds to was initialized, starting at zero.
