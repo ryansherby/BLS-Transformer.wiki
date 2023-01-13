@@ -13,10 +13,12 @@ To show the raw JSON dictionary, use `bls.json_response`. Otherwise, proceed wit
 ## Accessing the Data
 ### Get DataFrame
 ```
-df = bls.get_DataFrame(id=[<YOUR SERIES ID(S)>],index=[<INDEX(S)>],axis=1)
+df = bls.get_DataFrame(id=[<YOUR SERIES ID(S)>],index=[<INDEX(S)>],catalog_value=None,axis=1)
 ```
 * Returns a DataFrame concatenated on the Series ID of each individual DataFrame.
 * A DataFrame's index is the same as the order in which the Series it corresponds to was initialized, starting at zero.
+* The `catalog_value` chosen will replace the Series ID for each individual DataFrame.
+* The `axis` represents the direction the aggregate DataFrame will be concatenated on. 0 is vertical (index), 1 is horizontal (columns).
 * The first DataFrame requested will always possess the 'Period' key concatenated on. This will lead to odd results if DataFrames with different periods (e.g., monthly/quarterly) are concatenated within the same `get_DataFrame()` request.
 ### Get Catalog
 ```
